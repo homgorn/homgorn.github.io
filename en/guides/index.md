@@ -1,0 +1,6 @@
+# Engineering Guides
+
+- [Commercializing Open-Source Code & Forks Without Legal Risk (SPDX Matrix)](https://homgorn.github.io/en/guides/oss-spdx-commercialization/index.md): How permissive (MIT/Apache-2.0), copyleft (GPL/AGPL), and unlicensed public repositories map cleanly to legal engineering services.
+- [Technical SEO, AEO & GEO Blueprint (2026): Schema.org, llms.txt & Selective Indexing](https://homgorn.github.io/en/guides/technical-seo-aeo-geo-2026/index.md): Practical implementation standards uniting classical Google crawl hygiene with LLM citation surfaces: robots.txt crawler split, Answer-First HTML, and index.md twins.
+- [AI Engineering Control Plane: Layer-0 Verification & System-1 Decision Models](https://homgorn.github.io/en/guides/system-1-decision-control-plane/index.md): Architectural pattern pairing deterministic Python invariants with fast discriminative System-1 classification (Jev, gemini-decision-1), fail-closed policy enforcement, and privacy gates.
+- [Dual-Contour LLM Wiki & SQLite FTS5 Knowledge Graphs for Code Portfolios](https://homgorn.github.io/en/guides/dual-contour-llm-wiki-kg/index.md): Compiling 1,200+ repositories into structured 4-level Knowledge Graphs, FTS5 full-text indexes, and isolated public vs private wikis with zero broken links.

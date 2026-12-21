@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>sdxl-lightning — homgorn.github.io</title>
+  <meta name="description" content="Небольшой пример на Node.js, который дергает модель SDXL Lightning на fal.ai и показывает работу realtime-клиента: ключ кладётся в .env.local, дальше npm…">
+  <link rel="canonical" href="https://homgorn.github.io/ru/projects/sdxl-lightning/">
+  <link rel="alternate" hreflang="ru" href="https://homgorn.github.io/ru/projects/sdxl-lightning/">
+  <link rel="alternate" hreflang="en" href="https://homgorn.github.io/en/projects/sdxl-lightning/">
+  <link rel="alternate" hreflang="x-default" href="https://homgorn.github.io/">
+  <meta property="og:title" content="sdxl-lightning — homgorn.github.io">
+  <meta property="og:description" content="Небольшой пример на Node.js, который дергает модель SDXL Lightning на fal.ai и показывает работу realtime-клиента: ключ кладётся в .env.local, дальше npm…">
+  <meta property="og:image" content="https://homgorn.github.io/og/home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="homgorn.github.io — sdxl-lightning">
+  <meta property="og:url" content="https://homgorn.github.io/ru/projects/sdxl-lightning/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="sdxl-lightning — homgorn.github.io">
+  <meta name="twitter:description" content="Небольшой пример на Node.js, который дергает модель SDXL Lightning на fal.ai и показывает работу realtime-клиента: ключ кладётся в .env.local, дальше npm…">
+  <meta name="twitter:image" content="https://homgorn.github.io/og/home.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLMs Full Reference" href="/llms-full.txt">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "author": {"@type": "Person", "name": "Leinid D"}, "codeRepository": "https://github.com/homgorn/sdxl-lightning", "dateModified": "2024-02-24", "description": "Небольшой пример на Node.js, который дергает модель SDXL Lightning на fal.ai и показывает работу realtime-клиента: ключ кладётся в .env.local, дальше npm run dev и браузер отдаёт картинку. Это демонстрация одного…", "license": "AGPL-3.0", "name": "sdxl-lightning", "programmingLanguage": "JavaScript", "url": "https://homgorn.github.io/ru/projects/sdxl-lightning/"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://homgorn.github.io/ru/", "name": "homgorn.github.io", "position": 1}, {"@type": "ListItem", "item": "https://homgorn.github.io/ru/projects/", "name": "Проекты", "position": 2}, {"@type": "ListItem", "item": "https://homgorn.github.io/ru/category/media-video-3d/", "name": "Медиа, видео, аудио и 3D", "position": 3}, {"@type": "ListItem", "item": "https://homgorn.github.io/ru/projects/sdxl-lightning/", "name": "sdxl-lightning", "position": 4}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "email": "refertur.net@gmail.com", "name": "homgorn.github.io", "url": "https://homgorn.github.io/"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/ru/"><span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.2" fill="#fff"/><rect x="9" y="1" width="6" height="6" rx="1.2" fill="#93c5fd"/><rect x="1" y="9" width="6" height="6" rx="1.2" fill="#93c5fd"/><rect x="9" y="9" width="6" height="6" rx="1.2" fill="#fff"/></svg></span>homgorn.github.io</a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="/ru/">Главная</a>
+        <a href="/ru/cases/">Кейсы</a>
+        <a href="/ru/projects/" aria-current="page">Проекты</a>
+        <a href="/ru/services/">Услуги</a>
+        <a href="/ru/guides/">Гайды</a>
+        <a class="nav-search" href="/ru/projects/" title="Поиск"><span>Поиск</span><kbd>⌘K</kbd></a>
+        <a href="/ru/projects/sdxl-lightning/" hreflang="ru" aria-current="page">RU</a>
+        <a href="/en/projects/sdxl-lightning/" hreflang="en">EN</a>
+        <a class="nav-cta" href="/ru/services/catalogue/">219 услуг</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/ru/">Главная</a> / <a href="/ru/projects/">Проекты</a> / <a href="/ru/category/media-video-3d/">Медиа, видео, аудио и 3D</a> / <span>sdxl-lightning</span></nav>
+      <div class="hero"><h1>sdxl-lightning</h1><p class="lede">Открытый репозиторий · JavaScript · AGPL-3.0 · Медиа, видео, аудио и 3D / AI Video &amp; Image Diffusion Pipelines / SDXL Lightning &amp; Image-to-Text Vision</p></div>
+      <div class="answer-first"><p><strong>Коротко:</strong> Небольшой пример на Node.js, который дергает модель SDXL Lightning на fal.ai и показывает работу realtime-клиента: ключ кладётся в .env.local, дальше npm run dev и браузер отдаёт картинку. Это демонстрация одного эндпоинта, а не приложение.</p><p><strong>Кому и чем полезен:</strong> Перед тем как платить за генерацию, можно за десять минут посмотреть, какая там скорость и сколько стоит кадр, и решить, тянет ли это вообще продакшен для карточек товаров.</p><p><strong>Ограничения и лицензия:</strong> Каждый кадр стоит денег по вашему ключу fal.ai, и без него пример не запустится, а скорость зависит от очередей у провайдера. Код под AGPL: производное придётся публиковать вместе с исходниками, что неудобно для закрытого сервиса.</p><dl class="facts"><div><dt>Стек</dt><dd>JavaScript</dd></div><div><dt>Лицензия</dt><dd>AGPL-3.0</dd></div><div><dt>Категория</dt><dd><a href="/ru/category/media-video-3d/">Медиа, видео, аудио и 3D / AI Video &amp; Image Diffusion Pipelines / SDXL Lightning &amp; Image-to-Text Vision</a></dd></div><div><dt>Размер / активность</dt><dd>203 KB</dd></div><div><dt>Обновлён</dt><dd>2024-02-24 (с 2024-02-24)</dd></div><div><dt>Исходный код</dt><dd><a href="https://github.com/homgorn/sdxl-lightning" rel="noopener">homgorn/sdxl-lightning</a></dd></div><div><dt>Живое демо</dt><dd><a href="https://sdxl-lightning-amber.vercel.app" rel="noopener">https://sdxl-lightning-amber.vercel.app</a></dd></div><div><dt>LLM Twin</dt><dd><a href="/ru/projects/sdxl-lightning/index.md">index.md</a></dd></div></dl><div class="btn-row"><a class="btn" href="https://wa.me/77054384888?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Leinid%20D%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20sdxl-lightning%20%28https%3A//github.com/homgorn/sdxl-lightning%29" rel="noopener">Обсудить в WhatsApp</a><a class="btn ghost" href="#contacts">Все контакты</a><a class="btn ghost" href="https://github.com/homgorn/sdxl-lightning" rel="noopener">GitHub</a><a class="btn ghost" href="https://sdxl-lightning-amber.vercel.app" rel="noopener">Открыть демо</a></div></div>
+<section class="commercial-box"><h2>Формат внедрения, польза для бизнеса и сроки</h2><p><strong>Коммерческий формат:</strong> Пригодится как стенд: я поднимаю пример, замеряю скорость и считаю, во сколько обойдётся ваш объём генераций, а очереди, хранение картинок и модерация — уже отдельная работа.</p><p><strong>Практическое предложение и сроки:</strong> Проверю скорость и цену генерации на вашем объёме за $15/час, refertur.net@gmail.com.</p></section>
+<section class="quickstart"><h2>Быстрый запуск, правовой статус и стек</h2><p>Лицензия AGPL-3.0: при модификации кода сохраняются условия copyleft. Оплачивается инженерная услуга: настройка, хостинг и интеграция.</p><pre><code>git clone https://github.com/homgorn/sdxl-lightning.git
+cd sdxl-lightning
+npm install &amp;&amp; npm run build</code></pre><div class="meta" style="margin-top:0.85rem;"><span class="tag acc">javascript</span><span class="tag acc">sdxl fast image gen</span><span class="tag acc">media video blender automation</span><a class="tag" href="/ru/projects/?q=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9">Генерация изображений</a><a class="tag" href="/ru/projects/?q=JavaScript">JavaScript</a><a class="tag" href="/ru/projects/?q=AGPL-3.0%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8left">AGPL-3.0 — копиleft</a></div></section>
+<section class="readme-box"><h2>Архитектура и выдержка из документации (README)</h2><h3>Lightning Fast SDXL API demo by fal.ai</h3>
+<p>This application is a sample of the SDXL Lightning API [https://fal.ai/models/stable-diffusion-xl-lightning]. It also shows the fal.realtime client in action.</p>
+<h3>Prerequisites</h3>
+<p>1. Fal AI API key (for model access)</p>
+<h3>Getting started</h3>
+<p>1. Add the FALKEY to your .env.local file.</p>
+<pre><code>npm run dev</code></pre></section>
+<section><h2>Частые технические вопросы по sdxl-lightning</h2><div class="faq-list"><details open><summary>Как легально использовать sdxl-lightning в коммерческом проекте?</summary><p>Лицензия AGPL-3.0: при модификации кода сохраняются условия copyleft. Оплачивается инженерная услуга: настройка, хостинг и интеграция.</p></details><details><summary>Что входит во внедрение и какие сроки по sdxl-lightning?</summary><p>Проверю скорость и цену генерации на вашем объёме за $15/час, refertur.net@gmail.com.</p></details><details><summary>Какой технологический стек и окружение нужны для sdxl-lightning?</summary><p>Основной стек: JavaScript. Направление: Медиа, видео, аудио и 3D / AI Video &amp; Image Diffusion Pipelines / SDXL Lightning &amp; Image-to-Text Vision. Размер кодовой базы: 203 KB. Точные команды для клонирования и первого запуска указаны в блоке «Быстрый запуск» выше.</p></details><details><summary>Чем передача кода отличается от инженерной услуги?</summary><p>На свои открытые проекты с пермиссивной лицензией (MIT/Apache-2.0) сохраняются условия открытой лицензии плюс возможна заказная доработка. На форки и сторонний код продаётся исключительно инженерный труд — установка, настройка и интеграция без перепродажи чужих прав.</p></details><details><summary>Есть ли живое демо, ограничения и поддержка для sdxl-lightning?</summary><p>Публичное живое демо доступно по адресу: https://sdxl-lightning-amber.vercel.app. Каждый кадр стоит денег по вашему ключу fal.ai, и без него пример не запустится, а скорость зависит от очередей у провайдера. Код под AGPL: производное придётся публиковать вместе с исходниками, что неудобно для закрытого сервиса.</p></details></div></section>
+<section><h2>Похожие проверенные проекты</h2><div class="grid"><div class="card"><h3><a href="/ru/projects/stable-diffusion-webui-forge/">stable-diffusion-webui-forge</a></h3><p>Stable Diffusion WebUI Forge — платформа поверх веб-интерфейса Stable Diffusion на Gradio, созданная, чтобы облегчить…</p><div class="meta"><span class="tag">Python</span><span class="tag ok">AGPL-3.0</span></div></div></div></section>
+      <section id="contacts">
+        <div class="cta-band">
+          <h2>Готовы запустить решение на открытом коде?</h2>
+          <p class="lede">Инженерные услуги по открытому коду: развёртывание, ИИ-агенты, техническое SEO/AEO/GEO и аудит.</p>
+          <div class="btn-row">
+            <a class="btn" href="https://wa.me/77054384888?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Leinid%20D%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%3A%20sdxl-lightning%20%28https%3A//homgorn.github.io/ru/projects/sdxl-lightning/%29" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn ghost" href="https://t.me/notview" rel="noopener">Telegram @notview</a>
+            <a class="btn ghost" href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a>
+          </div>
+          <p class="cta-meta">Владелец: <strong>Leinid D</strong> · <a href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a> · <a href="https://wa.me/77054384888?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Leinid%20D%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%3A%20sdxl-lightning%20%28https%3A//homgorn.github.io/ru/projects/sdxl-lightning/%29" rel="noopener">+7 705 438 4888</a> · <a href="https://t.me/notview" rel="noopener">@notview</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="/ru/"><span class="brand-mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.2" fill="#fff"/><rect x="9" y="1" width="6" height="6" rx="1.2" fill="#93c5fd"/><rect x="1" y="9" width="6" height="6" rx="1.2" fill="#93c5fd"/><rect x="9" y="9" width="6" height="6" rx="1.2" fill="#fff"/></svg></span>homgorn.github.io</a>
+          <p style="margin:0.45rem 0 0;color:var(--fg-mute);font-size:0.82rem;">© 2026 homgorn.github.io · Leinid D</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Платформа</p>
+          <a href="/ru/">Главная</a>
+          <a href="/ru/cases/">Кейсы и досье</a>
+          <a href="/ru/projects/">Репозитории</a>
+          <a href="/ru/category/">Категории L1–L2</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Каталог и услуги</p>
+          <a href="/ru/services/">Витрина услуг</a>
+          <a href="/ru/services/catalogue/">Все 219 услуг</a>
+          <a href="/ru/#task-matcher">Подборщик стека</a>
+          <a href="/en/">English Version</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Гайды и ИИ-индексы</p>
+          <a href="/ru/guides/">Инженерные гайды</a><a href="/blog/">Блог (архив)</a><a href="/about.html">Обо мне</a><a href="/contacts.html">Контакты</a>
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/llms-projects.txt">llms-projects.txt</a>
+          <a href="/llms-services.txt">llms-services.txt</a>
+          <a href="/llms-full.txt">llms-full.txt</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-title">Связь и API</p>
+          <a href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a>
+          <a href="https://wa.me/77054384888?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Leinid%20D%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%3A%20sdxl-lightning%20%28https%3A//homgorn.github.io/ru/projects/sdxl-lightning/%29" rel="noopener">WhatsApp +7 705 438 4888</a>
+          <a href="https://t.me/notview" rel="noopener">Telegram @notview</a>
+          <a href="https://github.com/homgorn" rel="noopener">GitHub</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/feed.xml">RSS</a>
+        </div>
+      </div><div class="footer-tax"><p class="footer-title" style="font-size:0.78rem;color:var(--fg-mute);">Направления и разделы каталога</p><div class="footer-links"><a href="/ru/category/ai-agents/">ИИ-агенты и автоматизация</a><a href="/ru/category/devtools-ci-sdd/">DevTools, CI/CD и SDD</a><a href="/ru/category/media-video-3d/">Медиа, видео, аудио и 3D</a><a href="/ru/category/data-scraping-kg/">Данные, скрапинг и графы знаний</a><a href="/ru/category/web-astro-cms/">Веб, Astro, CMS и дизайн-системы</a><a href="/ru/category/mobile-desktop-os/">Мобильные и десктоп-приложения</a><a href="/ru/category/science-edu-research/">Обучение, исследования и наука</a><a href="/ru/category/commerce-saas-fintech/">E-Commerce, SaaS и FinTech</a><a href="/ru/category/bots-messaging-voice/">Telegram-боты, голос и мессенджеры</a><a href="/ru/category/seo-aeo-geo/">SEO, AEO, GEO и рост трафика</a></div></div></div>
+  </footer>
+  <script>(function(){document.addEventListener("keydown",function(e){if((e.metaKey||e.ctrlKey)&&String(e.key||"").toLowerCase()==="k"){var el=document.getElementById("sv-q")||document.getElementById("proj-q")||document.getElementById("wm-goal");if(el){e.preventDefault();el.focus();if(el.select)el.select();}else{e.preventDefault();location.href="/ru/projects/";}}});})();</script>
+</body>
+</html>

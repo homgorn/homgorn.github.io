@@ -1,0 +1,13 @@
+{
+  "name": "default",
+  "label": "Refertur 21st Obsidian Cobalt Theme",
+  "version": "2.0.0",
+  "palette": {
+    "bg": "#000000",
+    "bg_soft": "#0c0e15",
+    "bg_card": "#11131b",
+    "fg": "#f8fafc",
+    "fg_soft": "#b3b9cd",
+    "accent": "#2563eb"
+  }
+}

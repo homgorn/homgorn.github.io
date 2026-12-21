@@ -1,0 +1,54 @@
+# homgorn.github.io
+
+> Open-source engineering services, AI agent automation, and verified public repository catalog by Leinid D.
+
+## Primary Entry Points
+- [Home](https://homgorn.github.io/)
+- [Russian Catalog](https://homgorn.github.io/ru/)
+- [English Catalog](https://homgorn.github.io/en/)
+- [Category Hubs](https://homgorn.github.io/en/category/)
+- [Public Case Studies](https://homgorn.github.io/en/cases/)
+- [Top 15 Popular Packages](https://homgorn.github.io/en/services/popular/)
+- [Services Catalogue (219 Specs)](https://homgorn.github.io/en/services/catalogue/)
+- [Engineering Guides (E-E-A-T)](https://homgorn.github.io/en/guides/)
+
+## Engineering Services
+- Open-Source Setup & Hardening: Turnkey installation and configuration on client infrastructure.
+- Custom Development & AI Agents: Building production services, bots, and MCP integrations.
+- Technical SEO, AEO & GEO: Schema.org JSON-LD, llms.txt, and AI search discoverability.
+
+## Public Repositories
+- [real-voice-agent-free](https://github.com/homgorn/real-voice-agent-free): A Python platform where inbound call handling is split into adapters: speech recognition, the LLM, speech synthesis and the calendar each…
+- [harness-market-ds](https://github.com/homgorn/harness-market-ds): Multilingual static SEO-optimized catalog of DeepSeek Harness plugins built with Astro and deployed on Cloudflare.
+- [nomad-hyper](https://github.com/homgorn/nomad-hyper): Offline-first self-hosted knowledge and local AI server (Apache-2.0): air-gapped local LLMs, Kiwix archives, LoRa, IoT, and Unsloth LoRA…
+- [wp-oss-AI-agent](https://github.com/homgorn/wp-oss-AI-agent): Two pieces: a TypeScript orchestrator with a planner, a subagent router, memory and a policy engine, plus a self-hosted WordPress plugin…
+- [agwpd](https://github.com/homgorn/agwpd): A static site carrying a full Russian-language description of the Google Antigravity IDE plus a hundred-odd worked cases: web work on…
+- [ai-finance-hub](https://github.com/homgorn/ai-finance-hub): Public MIT-licensed prototype hub for AI finance tools and web showcases deployed on GitHub Pages.
+- [AI-Scraping-Stack](https://github.com/homgorn/AI-Scraping-Stack): You paste in a handful of competitor URLs and get back screenshots, a business read, a design audit and a generated website. Under the hood…
+- [appointmentbooker](https://github.com/homgorn/appointmentbooker): A Python voice agent that answers on a Twilio number, uses a dedicated classifier to work out the caller's intent, handles simple requests…
+- [argymaq-seo-case](https://github.com/homgorn/argymaq-seo-case): Static technical SEO audit report for argymaq.kg (horseback tours in Karakol): measured findings, phased roadmap, and reproducible checks.
+- [azan-verified](https://github.com/homgorn/azan-verified): Static prayer times directory covering 1,642 cities and towns across Russia, Uzbekistan, Kazakhstan, Kyrgyzstan, and Tajikistan.
+- [blender-mcp-ai-wiki](https://github.com/homgorn/blender-mcp-ai-wiki): Static knowledge base of prompts, setups, workflows, and worked cases for driving Blender via Python scripts and MCP servers.
+- [bot-to-bot-telegram](https://github.com/homgorn/bot-to-bot-telegram): A Node.js platform where AI agents live inside Telegram: bots are created and managed programmatically through Managed Bots, bots can talk…
+- [cifra](https://github.com/homgorn/cifra): A live client project: a full audit of the site of the print shop "Tsifra" in Izhevsk, pulling data from Yandex Webmaster and Metrica, plus…
+- [clawstack](https://github.com/homgorn/clawstack): A set of starter configs and workspace templates for OpenClaw: a budget config and a fully free one, rules for routing tasks to models…
+- [daily-vibe-coding-ideas-and-specs](https://github.com/homgorn/daily-vibe-coding-ideas-and-specs): A self-running Python pipeline that pulls at least 30 fresh features, startups and repositories each day from GitHub trending, Hacker News…
+- [electric-cholpon-ata-uslugi](https://github.com/homgorn/electric-cholpon-ata-uslugi): An Astro static site generated from JSON files: 85 types of work across 36 settlements of the Issyk-Kul region, plus a blog and a directory…
+- [estate-ing](https://github.com/homgorn/estate-ing): A one-page site for a design and construction firm, built as static files: responsive layout plus a contact form that goes out either…
+- [google-seo-automation](https://github.com/homgorn/google-seo-automation): Python automation suite for Google Analytics 4, Tag Manager, Search Console, Google Ads, and AI Overviews monitoring.
+- [homgorn.github.io](https://github.com/homgorn/homgorn.github.io): A personal site on Jekyll 4 running on GitHub Pages: the service cards are plain Markdown files in a _services folder, alongside category…
+- [landing-pro-saas](https://github.com/homgorn/landing-pro-saas): You hand it a screenshot of a site you like and a five-stage pipeline pulls the palette, typography and grid out of it, looks up keyword…
+
+## Contact & Attribution
+- Owner: Leinid D
+- Email: refertur.net@gmail.com
+- WhatsApp: +7 705 438 4888
+- Telegram: @notview
+
+## Machine-Readable Endpoints
+- [Full LLM Context](https://homgorn.github.io/llms-full.txt)
+- [Project Markdown Index](https://homgorn.github.io/llms-projects.txt)
+- [Services Markdown Index](https://homgorn.github.io/llms-services.txt)
+- [Services API](https://homgorn.github.io/api/services.json)
+- [Repositories API](https://homgorn.github.io/api/repos.json)
+- [Sitemap XML](https://homgorn.github.io/sitemap.xml)

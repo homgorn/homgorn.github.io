@@ -1,0 +1,97 @@
+{
+  "generated": "2026-12-21",
+  "owner": "Leinid D",
+  "email": "refertur.net@gmail.com",
+  "categories": [
+    {
+      "node_id": "l1-ai-agents",
+      "slug": "ai-agents",
+      "name": "AI & Autonomous Agents",
+      "name_ru": "ИИ-агенты и автоматизация",
+      "description": "Autonomous agents, MCP servers, LLM orchestration, and RAG pipelines.",
+      "description_ru": "Автономные агенты, MCP-серверы, оркестрация LLM и RAG-пайплайны.",
+      "repo_count": 438
+    },
+    {
+      "node_id": "l1-devtools-ci-sdd",
+      "slug": "devtools-ci-sdd",
+      "name": "DevTools, GitHub Actions, CI/CD & SDD",
+      "name_ru": "DevTools, CI/CD и SDD",
+      "description": "Developer CLIs, GitHub Actions workflows, testing suites, and SDD tooling.",
+      "description_ru": "Инструменты разработки, GitHub Actions, автотесты, CLI и спецификации SDD.",
+      "repo_count": 390
+    },
+    {
+      "node_id": "l1-media-video-3d",
+      "slug": "media-video-3d",
+      "name": "Media, Video, Audio & 3D Generation",
+      "name_ru": "Медиа, видео, аудио и 3D",
+      "description": "Image, video, voice synthesis, 3D Blender/MCP workflows, and creative pipelines.",
+      "description_ru": "Генерация изображений, видео, синтез речи, 3D-пайплайны и креатив.",
+      "repo_count": 181
+    },
+    {
+      "node_id": "l1-data-scraping-kg",
+      "slug": "data-scraping-kg",
+      "name": "Data Engineering, Scraping & Knowledge Graphs",
+      "name_ru": "Данные, скрапинг и графы знаний",
+      "description": "Web scraping stacks, ETL pipelines, SQLite FTS5, and knowledge graphs.",
+      "description_ru": "Парсеры, ETL-конвейеры, SQLite FTS5, графы знаний и аналитика.",
+      "repo_count": 83
+    },
+    {
+      "node_id": "l1-web-astro-cms",
+      "slug": "web-astro-cms",
+      "name": "Web, Astro, CMS & Design Systems",
+      "name_ru": "Веб, Astro, CMS и дизайн-системы",
+      "description": "Static showcases, Astro/WordPress builds, and accessible UI design systems.",
+      "description_ru": "Статические витрины, Astro, WordPress, шаблоны и компоненты интерфейса.",
+      "repo_count": 59
+    },
+    {
+      "node_id": "l1-mobile-desktop-os",
+      "slug": "mobile-desktop-os",
+      "name": "Mobile, macOS, iOS & Desktop Apps",
+      "name_ru": "Мобильные и десктоп-приложения",
+      "description": "Cross-platform mobile, macOS, Windows, and native desktop utilities.",
+      "description_ru": "Приложения под iOS, Android, macOS, Windows и нативные утилиты.",
+      "repo_count": 41
+    },
+    {
+      "node_id": "l1-science-edu-research",
+      "slug": "science-edu-research",
+      "name": "Education, Research & Scientific Computing",
+      "name_ru": "Обучение, исследования и наука",
+      "description": "Offline knowledge hubs, research workflows, and educational platforms.",
+      "description_ru": "Учебные платформы, базы знаний, научные вычисления и интерактивные курсы.",
+      "repo_count": 34
+    },
+    {
+      "node_id": "l1-commerce-saas-fintech",
+      "slug": "commerce-saas-fintech",
+      "name": "E-Commerce, Affiliate, SaaS & FinTech",
+      "name_ru": "E-Commerce, SaaS и FinTech",
+      "description": "Affiliate directories, booking storefronts, SaaS starters, and fintech tools.",
+      "description_ru": "Партнёрские витрины, каталоги товаров, биллинг и бизнес-автоматизация.",
+      "repo_count": 33
+    },
+    {
+      "node_id": "l1-bots-messaging-voice",
+      "slug": "bots-messaging-voice",
+      "name": "Telegram Bots, Voice & Messaging",
+      "name_ru": "Telegram-боты, голос и мессенджеры",
+      "description": "AI phone agents, Telegram/WhatsApp bots, and automated messaging workflows.",
+      "description_ru": "Голосовые ассистенты, Telegram/WhatsApp-боты и омниканальная автоматизация.",
+      "repo_count": 27
+    },
+    {
+      "node_id": "l1-seo-aeo-geo",
+      "slug": "seo-aeo-geo",
+      "name": "SEO, AEO, GEO & Growth",
+      "name_ru": "SEO, AEO, GEO и рост трафика",
+      "description": "Schema.org JSON-LD, llms.txt, technical SEO audits, and AI search optimization.",
+      "description_ru": "Микроразметка Schema.org JSON-LD, llms.txt, аудит сайтов и видимость в ИИ-поиске.",
+      "repo_count": 22
+    }
+  ]
+}

@@ -1,89 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" 
-     xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/"
-     xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel>
-  <title>Блог Leinid D - Веб-разработка и SEO</title>
-  <link>https://homgorn.github.io</link>
-  <description>Статьи о веб-разработке на WordPress, SEO-продвижении, нейросетях и автоматизации бизнеса. Опыт 10+ лет.</description>
-  <language>ru</language>
-  <lastBuildDate>Fri, 24 Apr 2026 12:00:00 +0500</lastBuildDate>
-  <atom:link href="https://homgorn.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-  <managingEditor>refertur.net@gmail.com (Leinid D)</managingEditor>
-  <webMaster>refertur.net@gmail.com (Leinid D)</webMaster>
-  
-  <!-- Article 1 -->
-  <item>
-    <title>Как ускорить WordPress сайт: 20 практических советов</title>
-    <link>https://homgorn.github.io/blog/wordpress-seo-optimizatsiya-stranits.html</link>
-    <description>Полное руководство по оптимизации скорости WordPress. 20 практических советов для ускорения сайта.</description>
-    <pubDate>Fri, 24 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/wordpress-seo-optimizatsiya-stranits.html</guid>
-    <category>WordPress</category>
-    <category>Веб-разработка</category>
-  </item>
-  
-  <!-- Article 2 -->
-  <item>
-    <title>Как использовать нейросети для бизнеса</title>
-    <link>https://homgorn.github.io/blog/neyroseti-dlya-biznesa.html</link>
-    <description>Практическое руководство по интеграции ChatGPT, Claude в бизнес-процессы.</description>
-    <pubDate>Mon, 20 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/neyroseti-dlya-biznesa.html</guid>
-    <category>Нейросети</category>
-    <category>AI</category>
-  </item>
-  
-  <!-- Article 3 -->
-  <item>
-    <title>SEO чеклист 2026: что работает</title>
-    <link>https://homgorn.github.io/blog/seo-checklist-2026.html</link>
-    <description>Актуальный чеклист SEO-продвижения. Что важно учитывать в 2026 году.</description>
-    <pubDate>Tue, 15 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/seo-checklist-2026.html</guid>
-    <category>SEO</category>
-    <category>Продвижение</category>
-  </item>
-  
-  <!-- Article 4 -->
-  <item>
-    <title>Автоматизация бизнеса с n8n</title>
-    <link>https://homgorn.github.io/blog/avtomatizatsiya-biznesa-n8n.html</link>
-    <description>Настройка автоматических воронок продаж, интеграции с CRM.</description>
-    <pubDate>Thu, 10 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/avtomatizatsiya-biznesa-n8n.html</guid>
-    <category>Автоматизация</category>
-    <category>n8n</category>
-  </item>
-  
-  <!-- Article 5 -->
-  <item>
-    <title>Как создать интернет-магазин на WordPress</title>
-    <link>https://homgorn.github.io/blog/kak-sozdat-internet-magazin.html</link>
-    <description>Пошаговое руководство от выбора хо��тинга до первых продаж.</description>
-    <pubDate>Sat, 05 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/kak-sozdat-internet-magazin.html</guid>
-    <category>WordPress</category>
-    <category>Интернет-магазин</category>
-  </item>
-  
-  <!-- Article 6 -->
-  <item>
-    <title>Защита WordPress от взлома</title>
-    <link>https://homgorn.github.io/blog/bezopasnost-wordpress.html</link>
-    <description>Полный чеклист безопасности WordPress. 15 шагов для защиты сайта.</description>
-    <pubDate>Tue, 01 Apr 2026 12:00:00 +0500</pubDate>
-    <dc:creator>Leinid D</dc:creator>
-    <guid isPermaLink="true">https://homgorn.github.io/blog/bezopasnost-wordpress.html</guid>
-    <category>Безопасность</category>
-    <category>WordPress</category>
-  </item>
-  
-</channel>
-</rss>
+<rss version="2.0"><channel><title>homgorn.github.io</title><link>https://homgorn.github.io/</link><description>Open-source engineering services: installation, custom development, technical SEO, AEO, GEO, and AI search visibility by Leinid D.</description>
+  <item><title>real-voice-agent-free</title><link>https://homgorn.github.io/en/projects/real-voice-agent-free/</link><guid>https://homgorn.github.io/en/projects/real-voice-agent-free/</guid><description>A Python platform where inbound call handling is split into adapters: speech recognition, the LLM, speech synthesis and the calendar each plug in behind their own interface, so a…</description></item>
+  <item><title>harness-market-ds</title><link>https://homgorn.github.io/en/projects/harness-market-ds/</link><guid>https://homgorn.github.io/en/projects/harness-market-ds/</guid><description>Multilingual static SEO-optimized catalog of DeepSeek Harness plugins built with Astro and deployed on Cloudflare.</description></item>
+  <item><title>nomad-hyper</title><link>https://homgorn.github.io/en/projects/nomad-hyper/</link><guid>https://homgorn.github.io/en/projects/nomad-hyper/</guid><description>Offline-first self-hosted knowledge and local AI server (Apache-2.0): air-gapped local LLMs, Kiwix archives, LoRa, IoT, and Unsloth LoRA workflows.</description></item>
+  <item><title>wp-oss-AI-agent</title><link>https://homgorn.github.io/en/projects/wp-oss-ai-agent/</link><guid>https://homgorn.github.io/en/projects/wp-oss-ai-agent/</guid><description>Two pieces: a TypeScript orchestrator with a planner, a subagent router, memory and a policy engine, plus a self-hosted WordPress plugin with REST endpoints, WP-CLI commands, a…</description></item>
+  <item><title>agwpd</title><link>https://homgorn.github.io/en/projects/agwpd/</link><guid>https://homgorn.github.io/en/projects/agwpd/</guid><description>A static site carrying a full Russian-language description of the Google Antigravity IDE plus a hundred-odd worked cases: web work on React, Next.js and Vue, backends on Node…</description></item>
+  <item><title>ai-finance-hub</title><link>https://homgorn.github.io/en/projects/ai-finance-hub/</link><guid>https://homgorn.github.io/en/projects/ai-finance-hub/</guid><description>Public MIT-licensed prototype hub for AI finance tools and web showcases deployed on GitHub Pages.</description></item>
+  <item><title>AI-Scraping-Stack</title><link>https://homgorn.github.io/en/projects/ai-scraping-stack/</link><guid>https://homgorn.github.io/en/projects/ai-scraping-stack/</guid><description>You paste in a handful of competitor URLs and get back screenshots, a business read, a design audit and a generated website. Under the hood are ten scraping providers with cascade…</description></item>
+  <item><title>appointmentbooker</title><link>https://homgorn.github.io/en/projects/appointmentbooker/</link><guid>https://homgorn.github.io/en/projects/appointmentbooker/</guid><description>A Python voice agent that answers on a Twilio number, uses a dedicated classifier to work out the caller&#x27;s intent, handles simple requests in code and hands complex ones to an…</description></item>
+  <item><title>argymaq-seo-case</title><link>https://homgorn.github.io/en/projects/argymaq-seo-case/</link><guid>https://homgorn.github.io/en/projects/argymaq-seo-case/</guid><description>Static technical SEO audit report for argymaq.kg (horseback tours in Karakol): measured findings, phased roadmap, and reproducible checks.</description></item>
+  <item><title>azan-verified</title><link>https://homgorn.github.io/en/projects/azan-verified/</link><guid>https://homgorn.github.io/en/projects/azan-verified/</guid><description>Static prayer times directory covering 1,642 cities and towns across Russia, Uzbekistan, Kazakhstan, Kyrgyzstan, and Tajikistan.</description></item>
+  <item><title>blender-mcp-ai-wiki</title><link>https://homgorn.github.io/en/projects/blender-mcp-ai-wiki/</link><guid>https://homgorn.github.io/en/projects/blender-mcp-ai-wiki/</guid><description>Static knowledge base of prompts, setups, workflows, and worked cases for driving Blender via Python scripts and MCP servers.</description></item>
+  <item><title>bot-to-bot-telegram</title><link>https://homgorn.github.io/en/projects/bot-to-bot-telegram/</link><guid>https://homgorn.github.io/en/projects/bot-to-bot-telegram/</guid><description>A Node.js platform where AI agents live inside Telegram: bots are created and managed programmatically through Managed Bots, bots can talk to each other in groups and via business…</description></item>
+  <item><title>cifra</title><link>https://homgorn.github.io/en/projects/cifra/</link><guid>https://homgorn.github.io/en/projects/cifra/</guid><description>A live client project: a full audit of the site of the print shop &quot;Tsifra&quot; in Izhevsk, pulling data from Yandex Webmaster and Metrica, plus competitor and equipment analysis, GEO…</description></item>
+  <item><title>clawstack</title><link>https://homgorn.github.io/en/projects/clawstack/</link><guid>https://homgorn.github.io/en/projects/clawstack/</guid><description>A set of starter configs and workspace templates for OpenClaw: a budget config and a fully free one, rules for routing tasks to models, security guidance for a local machine or a…</description></item>
+  <item><title>daily-vibe-coding-ideas-and-specs</title><link>https://homgorn.github.io/en/projects/daily-vibe-coding-ideas-and-specs/</link><guid>https://homgorn.github.io/en/projects/daily-vibe-coding-ideas-and-specs/</guid><description>A self-running Python pipeline that pulls at least 30 fresh features, startups and repositories each day from GitHub trending, Hacker News, Product Hunt, Reddit, npm and RSS…</description></item>
+  <item><title>electric-cholpon-ata-uslugi</title><link>https://homgorn.github.io/en/projects/electric-cholpon-ata-uslugi/</link><guid>https://homgorn.github.io/en/projects/electric-cholpon-ata-uslugi/</guid><description>An Astro static site generated from JSON files: 85 types of work across 36 settlements of the Issyk-Kul region, plus a blog and a directory of local electricians. Every page…</description></item>
+  <item><title>estate-ing</title><link>https://homgorn.github.io/en/projects/estate-ing/</link><guid>https://homgorn.github.io/en/projects/estate-ing/</guid><description>A one-page site for a design and construction firm, built as static files: responsive layout plus a contact form that goes out either through PHP mail() on ordinary hosting or…</description></item>
+  <item><title>google-seo-automation</title><link>https://homgorn.github.io/en/projects/google-seo-automation/</link><guid>https://homgorn.github.io/en/projects/google-seo-automation/</guid><description>Python automation suite for Google Analytics 4, Tag Manager, Search Console, Google Ads, and AI Overviews monitoring.</description></item>
+  <item><title>homgorn.github.io</title><link>https://homgorn.github.io/en/projects/homgorn-github-io/</link><guid>https://homgorn.github.io/en/projects/homgorn-github-io/</guid><description>A personal site on Jekyll 4 running on GitHub Pages: the service cards are plain Markdown files in a _services folder, alongside category pages, custom layouts and styles. Content…</description></item>
+  <item><title>landing-pro-saas</title><link>https://homgorn.github.io/en/projects/landing-pro-saas/</link><guid>https://homgorn.github.io/en/projects/landing-pro-saas/</guid><description>You hand it a screenshot of a site you like and a five-stage pipeline pulls the palette, typography and grid out of it, looks up keyword demand through Brave Search, writes…</description></item>
+  <item><title>lotele-rss</title><link>https://homgorn.github.io/en/projects/lotele-rss/</link><guid>https://homgorn.github.io/en/projects/lotele-rss/</guid><description>A small Python repository with a name that looks like an RSS feed and a one-word description, so its purpose cannot be read from anything public. The only honest statement is…</description></item>
+  <item><title>nexusframe-ai-factory</title><link>https://homgorn.github.io/en/projects/nexusframe-ai-factory/</link><guid>https://homgorn.github.io/en/projects/nexusframe-ai-factory/</guid><description>A local Python service that turns a property listing into an ad video: it takes a Cian listing URL and runs the job through ComfyUI with FLUX.1 for frames, 3D Gaussian Splatting…</description></item>
+  <item><title>replicate-cog-ltx-video-0.9.7-distilled</title><link>https://homgorn.github.io/en/projects/replicate-cog-ltx-video-0-9-7-distilled/</link><guid>https://homgorn.github.io/en/projects/replicate-cog-ltx-video-0-9-7-distilled/</guid><description>The upstream replicate/cog-ltx-video-0.9.7-distilled is a Cog wrapper that generates video through the LTX Video 0.9.7-distilled architecture from Lightricks. It claims three…</description></item>
+  <item><title>sagoth.github.io</title><link>https://homgorn.github.io/en/projects/sagoth-github-io/</link><guid>https://homgorn.github.io/en/projects/sagoth-github-io/</guid><description>A second personal one-page site in HTML under a separate name, with the same job as the main one: a page about a person and the services they offer. There is no public README…</description></item>
+  <item><title>sdxl-lightning</title><link>https://homgorn.github.io/en/projects/sdxl-lightning/</link><guid>https://homgorn.github.io/en/projects/sdxl-lightning/</guid><description>A small Node.js sample that calls the SDXL Lightning model on fal.ai and shows the realtime client in action: put the key in .env.local, run npm run dev, and the browser returns…</description></item>
+  <item><title>sntnk</title><link>https://homgorn.github.io/en/projects/sntnk/</link><guid>https://homgorn.github.io/en/projects/sntnk/</guid><description>Multi-page static commercial site for Syntonik fuel additive covering 30 cities, CDEK pickup points, 30 articles, and GEO/SEO markup.</description></item>
+  <item><title>syntonik-build</title><link>https://homgorn.github.io/en/projects/syntonik-build/</link><guid>https://homgorn.github.io/en/projects/syntonik-build/</guid><description>Python site generation toolchain for Syntonik: pickup-point research, Answer-First blocks for AI search, and an LLM wiki (306 pages, 0 SEO errors).</description></item>
+  <item><title>trendpulse</title><link>https://homgorn.github.io/en/projects/trendpulse/</link><guid>https://homgorn.github.io/en/projects/trendpulse/</guid><description>A small service where you pass in a theme and a platform — say &quot;battle royale&quot; and mobile — and get back a concept: the idea, the audience, a monetisation angle, the risks and a…</description></item>
+  <item><title>universal-ai-capability-platform</title><link>https://homgorn.github.io/en/projects/universal-ai-capability-platform/</link><guid>https://homgorn.github.io/en/projects/universal-ai-capability-platform/</guid><description>Provider-neutral AI capability registry to discover, evaluate, route, and execute AI tools across models and vendors.</description></item>
+  <item><title>actions-probe</title><link>https://homgorn.github.io/en/projects/actions-probe/</link><guid>https://homgorn.github.io/en/projects/actions-probe/</guid><description>A throwaway repository for checking that GitHub Actions runs end to end. There is no product code in it: the whole page description is two words and there is no README.</description></item>
+</channel></rss>

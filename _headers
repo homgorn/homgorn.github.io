@@ -1,0 +1,50 @@
+# homgorn.github.io static headers (Cloudflare Workers Assets / Pages / Netlify)
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Cache-Control: public, max-age=0, must-revalidate
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/og/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
+/icons/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/favicon.ico
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/robots.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/feed.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/llms*.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/search-index.json
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/api/*
+  ! Cache-Control
+  Cache-Control: public, max-age=3600

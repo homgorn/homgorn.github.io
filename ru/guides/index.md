@@ -1,0 +1,6 @@
+# Инженерные гайды
+
+- [Коммерциализация открытого кода и форков без юридических рисков (матрица SPDX)](https://homgorn.github.io/ru/guides/oss-spdx-commercialization/index.md): Как разделить MIT/Apache, GPL/AGPL и код без явной лицензии в инженерных услугах без перепродажи чужих авторских прав.
+- [Техническое SEO, AEO и GEO в 2026 году: Schema.org, llms.txt и селективный noindex](https://homgorn.github.io/ru/guides/technical-seo-aeo-geo-2026/index.md): Практический стандарт технической оптимизации под Google и нейросети (ChatGPT Search, Perplexity, AI Overviews): разделение краулеров, Answer-First и Markdown-двойники.
+- [Control Plane для ИИ-разработки: Layer-0 проверки и Decision-модели (Jev / Gemini)](https://homgorn.github.io/ru/guides/system-1-decision-control-plane/index.md): Архитектура надёжного ИИ-пайплайна: детерминированные Layer-0 скрипты, быстрая маршрутизация через Decision-модели, fail-closed политики и изоляция секретов.
+- [Двухконтурная LLM Wiki и граф знаний в SQLite FTS5 для масштабных портфелей кода](https://homgorn.github.io/ru/guides/dual-contour-llm-wiki-kg/index.md): Компиляция 1 200+ репозиториев в 4-уровневый граф знаний SQLite KG, индекс FTS5 и раздельные публичную и приватную вики без битых ссылок.

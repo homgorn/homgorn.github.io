@@ -1,0 +1,224 @@
+# Полный каталог инженерных услуг (219)
+
+- Canonical: https://homgorn.github.io/ru/services/catalogue/
+- Full LLM Index: https://homgorn.github.io/llms-services.txt
+
+- [ИИ-рецепционист на входящие звонки 24/7](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-001/) — $700–$1 050
+- [Запись клиентов на приём голосовым ботом](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-002/) — $560–$840
+- [Возврат пропущенных звонков и мгновенный перезвон](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-003/) — $160–$240
+- [Квалификация лидов по входящим звонкам](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-004/) — $240–$360
+- [Умный IVR вместо голосового меню](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-005/) — $420–$700
+- [Распознавание срочных звонков и вызов дежурного](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-006/) — $490–$770
+- [Приём звонков в нерабочее время и выходные](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-007/) — $200–$320
+- [Исходящие звонки: подтверждение записи и возвращение no-show](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-008/) — $490–$840
+- [Исходящий обзвон лидов с квалификацией](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-009/) — $1 000–$1 500
+- [Двуязычный голосовой агент RU+EN](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-010/) — $840–$1 400
+- [Замена секретаря: ИИ на первичке, человек на сложном](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-011/) — $700–$1 120
+- [Фильтрация спам- и робот-звонков на входящих](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-012/) — $350–$560
+- [ИИ-консьерж для клиники и салона без предварительной записи](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-013/) — $1 000–$1 500
+- [Аутсорс входящей линии на ИИ-стеке](https://homgorn.github.io/ru/services/item/voice-and-conversation-t4-voice-014/) — $700–$1 050
+- [AI-агент первой линии в хелпдеске](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-015/) — $560–$910
+- [Чат-бот на сайте и в мессенджерах с переходом к оператору](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-016/) — $490–$840
+- [ИИ-агент для личных сообщений WhatsApp, VK и Instagram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-017/) — $560–$910
+- [Голосовая эскалация ИИ в контакт-центре](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-018/) — $420–$700
+- [Разбор звонка после завершения: транскрипт в CRM и тикет](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-019/) — $490–$770
+- [Ежемесячная доводка и оценка ИИ-агента в поддержке](https://homgorn.github.io/ru/services/item/voice-and-conversation-t4-voice-020/) — $240–$320
+- [Telegram-бот для заявок и записи](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-021/) — $160–$280
+- [Telegram-магазин с оплатой (в т.ч. Stars)](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-022/) — $280–$480
+- [RAG-бот поддержки в Telegram по базе знаний](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-023/) — $490–$770
+- [Рассылки и сегментация по своей базе в Telegram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-024/) — $350–$560
+- [Telegram-бот как воронка заявка → сделка → задача](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-025/) — $630–$980
+- [Автопубликация контента в Telegram-канал по расписанию](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-026/) — $420–$700
+- [Инфраструктура взаимодействия ботов в Telegram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-027/) — $1 200–$2 000
+- [Антиспам-бот для Telegram с ИИ-ловушкой для спамеров](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-028/) — $350–$560
+- [Приём заявок с сайта в Telegram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-029/) — $200–$320
+- [Внутренний ИИ-ассистент по базе знаний компании в Telegram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-030/) — $630–$1 050
+- [AI-агент в WhatsApp Business](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-031/) — $560–$910
+- [Бот сообщества ВК для автоответчика и заявок](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-032/) — $200–$360
+- [Автоматизация директа Instagram](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-033/) — $490–$840
+- [Конверсионная корзина в мессенджере](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-034/) — $630–$1 050
+- [Омниканальная шина: сайт + мессенджеры + почта в одном агенте](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-035/) — $1 500–$2 500
+- [ИИ-ассистент менеджера по продажам](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-036/) — $560–$910
+- [Copilot оператора поддержки: черновики и суммари](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-037/) — $560–$910
+- [Внутренний поисковый ассистент по регламентам](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-038/) — $280–$440
+- [ИИ-тренер отдела продаж: разбор звонков и тренировки](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-039/) — $700–$1 120
+- [ИИ-ассистент диспетчера и приёмки заявок](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-040/) — $560–$910
+- [Клонирование голоса: образец → своя модель голоса](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-041/) — $80–$160
+- [AI-озвучка видео для контент-фабрики](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-042/) — $160–$320
+- [AI-дубляж видео на другой язык](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-043/) — $200–$400
+- [Фирменный ИИ-голос для рекламы и рилсов](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-044/) — $120–$240
+- [Пакетная озвучка каталога и обучающих видео](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-045/) — $200–$360
+- [Транскрипция и архив звонков с поиском](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-046/) — $350–$560
+- [QA-разбор звонков по чек-листу](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-047/) — $490–$770
+- [Аналитика воронки звонков и скорости ответа](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-048/) — $420–$700
+- [Ежемесячный отчёт по качеству звонков для руководителя](https://homgorn.github.io/ru/services/item/voice-and-conversation-t4-voice-049/) — $280–$420
+- [Разбор разговоров: тональность, стоп-слова, обещания](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-050/) — $490–$770
+- [Консолидация колл-центра на ИИ-стек](https://homgorn.github.io/ru/services/item/voice-and-conversation-t3-voice-051/) — $1 500–$2 500
+- [Двуязычная линия поддержки RU+EN с маршрутизацией](https://homgorn.github.io/ru/services/item/voice-and-conversation-t2-voice-052/) — $320–$520
+- [Бот скорости ответа на лид (speed-to-lead)](https://homgorn.github.io/ru/services/item/voice-and-conversation-t1-voice-053/) — $160–$240
+- [Технический SEO-аудит сайта (базовый)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-001/) — $120–$280
+- [Оптимизация Core Web Vitals (INP/LCP/CLS)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-002/) — $100–$320
+- [Он-пай оптимизация одной страницы](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-003/) — $10–$20
+- [Семантическое ядро и кластеризация запросов](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-004/) — $40–$100
+- [Массовая проработка title, description и H1](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-005/) — $30–$80
+- [Настройка robots.txt, sitemap.xml и правил доступа](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-006/) — $20–$60
+- [Развёртывание Schema.org разметки](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-007/) — $30–$80
+- [Генерация llms.txt для ИИ-движков](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-008/) — $10–$30
+- [Политика доступа ИИ-краулеров (robots.txt для LLM)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-009/) — $40–$100
+- [Настройка плагина Rank Math на WordPress](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-010/) — $30–$60
+- [Настройка GSC, GA4 и отчётного дашборда](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-011/) — $20–$50
+- [Карта редиректов и чистка битых ссылок](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-012/) — $40–$120
+- [Дизайн и сборка лендинга](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-013/) — $120–$280
+- [Продающий текст для лендинга](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-014/) — $30–$70
+- [Корпоративный сайт на WordPress](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-015/) — $875–$2 100
+- [Запуск магазина на WooCommerce](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-016/) — $700–$1 575
+- [FAQ-блоки и оптимизация под featured snippets](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-017/) — $20–$50
+- [SEO-статья на русском (разовая)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-018/) — $20–$40
+- [SEO-статья на английском (разовая)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-019/) — $20–$50
+- [Страница сравнения («X против Y»)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-020/) — $80–$180
+- [Пакет страниц услуг из фич-листа](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-021/) — $80–$200
+- [Настройка блога и контент-план](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-022/) — $30–$70
+- [Анализ контентных пробелов относительно конкурентов](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-023/) — $100–$240
+- [Аудит цитирования бренда в ответах ИИ](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-024/) — $100–$240
+- [Пакет оптимизации под AEO/GEO](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-025/) — $875–$1 750
+- [Авторские страницы и сущности бренда (E-E-A-T)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-026/) — $40–$100
+- [Публикация данных в машиночитаемом виде для ИИ](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-027/) — $200–$500
+- [Лендинги под филиалы и города](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-028/) — $200–$440
+- [Шаблон для программатик-SEO](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-029/) — $420–$980
+- [Пайплайн данных для программатик-SEO](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-030/) — $750–$2 000
+- [Пилот программатик-SEO (50–100 страниц)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-031/) — $630–$1 225
+- [Обновление контента и возврат просадки](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-032/) — $60–$140
+- [Архитектура внутренних ссылок](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-033/) — $120–$320
+- [Карта контентной архитектуры и тематических кластеров](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-034/) — $60–$140
+- [Перевод всего сайта RU→EN](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-035/) — $700–$1 575
+- [hreflang и архитектура многоязычного сайта](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-036/) — $80–$200
+- [Переработка контента в другие форматы](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-037/) — $20–$50
+- [Оптимизация CTA и форм захвата лидов](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-038/) — $30–$80
+- [Оптимизация изображений и медиа](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-039/) — $20–$60
+- [Настройка хостинга, CDN и кэша страниц](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-040/) — $80–$200
+- [Настройка пресс-центра и релизов](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-041/) — $40–$100
+- [Страница под лид-магнит (гайд, чек-лист, расчёт)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-042/) — $100–$240
+- [Настройка AI-генератора сайтов под клиента](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-043/) — $630–$1 575
+- [Извлечение дизайн-системы и библиотека компонентов](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-044/) — $525–$1 225
+- [SEO-настройка headless-сайта на Next.js](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-045/) — $350–$875
+- [Ежемесячная поддержка WordPress](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-046/) — $40–$80
+- [Ежемесячное SEO-сопровождение](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-047/) — $160–$320
+- [Контент-фабрика на аутсорсе (8–12 материалов в месяц)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-048/) — $1 050–$2 100
+- [Ежемесячный мониторинг цитирования в ИИ](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-049/) — $100–$200
+- [Сопровождение программатик-SEO](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-050/) — $280–$630
+- [Техническое SEO для крупных сайтов (1000+ URL)](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-051/) — $700–$1 575
+- [Пакет локальных площадок и профиля бизнеса](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-052/) — $30–$80
+- [Сопровождение локализации RU/EN](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-053/) — $160–$360
+- [Диагностика просадки трафика после обновления](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-054/) — $280–$630
+- [Сборка сайта по скриншотам и референсам конкурента](https://homgorn.github.io/ru/services/item/seo-content-and-web-t2-seo-055/) — $350–$875
+- [MCP-сервер под одну внутреннюю систему](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-mcp-001/) — $360–$640
+- [MCP-сервер с OAuth 2.1, PKCE и per-user токенами](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-mcp-002/) — $1 400–$2 450
+- [Публичный multi-tenant MCP-сервер для SaaS-продукта](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-mcp-003/) — $4 500–$8 000
+- [Подключение MCP в существующие клиенты (Claude Desktop, Cursor, VS Code)](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-mcp-004/) — $400–$720
+- [Аудит и сокращение поверхности инструментов MCP](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-mcp-005/) — $320–$560
+- [Ретейнер на сопровождение MCP-серверов](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-mcp-006/) — $160–$400
+- [Локальный MCP-стек на машине клиента (данные не уходят наружу)](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-mcp-007/) — $1 750–$3 150
+- [Одноцелевой агент (2–4 инструмента) с базовыми eval-наборами](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-agt-001/) — $400–$600
+- [Агент с несколькими инструментами, памятью и админ-интерфейсом](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-agt-002/) — $1 750–$3 150
+- [Мультиагентная система с оркестрацией](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-agt-003/) — $6 000–$11 000
+- [Self-hosted AI-агент для WordPress + WooCommerce](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-agt-004/) — $2 100–$3 850
+- [Агент с human-in-the-loop и согласованием](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-agt-005/) — $700–$1 200
+- [Внутренний агент для рутины (задачи, тикеты, операционка)](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-agt-006/) — $800–$1 400
+- [Ретейнер на сопровождение и развитие агентной системы](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-agt-007/) — $240–$500
+- [RAG-пилот по одной коллекции документов](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-rag-001/) — $500–$800
+- [Продакшн RAG с гибридным поиском и реранком](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rag-002/) — $1 925–$3 150
+- [Корпоративный RAG с RBAC, SSO и аудитом](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-rag-003/) — $5 000–$8 500
+- [On-prem RAG с локальными моделями (ничего не уходит наружу)](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rag-004/) — $1 575–$2 625
+- [Document AI: PDF и сканы в структурированные данные](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rag-005/) — $1 225–$2 100
+- [Векторный поиск и эмбеддинг-инфраструктура как сервис](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rag-006/) — $500–$900
+- [База знаний поддержки с панелью администратора](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rag-007/) — $2 100–$3 500
+- [Один n8n-воркфлоу (триггер, одна-две интеграции)](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-wfl-001/) — $30–$60
+- [Захват лидов в CRM с уведомлениями](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-wfl-002/) — $240–$400
+- [Маршрутизация документов и цепочка согласований](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-wfl-003/) — $500–$900
+- [Автоматизированный хребет из 5–15 воркфлоу](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-wfl-004/) — $2 100–$3 850
+- [AI-агент квалификации лидов в n8n с шагом согласования](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-wfl-005/) — $1 050–$1 925
+- [Ретейнер на поддержку n8n-воркфлоу](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-wfl-006/) — $100–$240
+- [Развёртывание и hardening self-hosted n8n](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-wfl-007/) — $300–$500
+- [Миграция ручного процесса в автоматизированный пайплайн](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-wfl-008/) — $1 575–$2 800
+- [Парсер одного простого сайта в CSV или JSON](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-scr-001/) — $120–$240
+- [Парсер JS-сайта с прокси и обходом антибота](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-002/) — $500–$1 000
+- [Парсер крупного каталога локального бизнеса](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-003/) — $2 100–$4 200
+- [Настройка мониторинга цен конкурентов](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-004/) — $480–$800
+- [Сбор базы лидов из открытых данных](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-005/) — $875–$1 575
+- [Ретейнер на регулярный сбор данных и мониторинг конкурентов](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-scr-006/) — $160–$320
+- [Агентный пайплайн веб-разведки: URL → инсайты → HTML/React](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-007/) — $600–$1 100
+- [Анализ скриншотов страниц vision-language моделями](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-008/) — $280–$500
+- [Архивирование сайта и отслеживание изменений](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-scr-009/) — $600–$1 100
+- [Аудит и снижение расходов на LLM](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-llm-001/) — $500–$900
+- [Слой фолбэка между LLM-провайдерами (каскад)](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-llm-002/) — $400–$700
+- [Семантический кэш и компрессия промптов](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-llm-003/) — $400–$700
+- [Ежемесячный ретейнер по LLM-оптимизации](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-llm-004/) — $200–$400
+- [Внутренняя админ-панель для операций клиента](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-tool-001/) — $1 400–$2 450
+- [Кастомный внутренний портал с несколькими интеграциями](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-tool-002/) — $3 150–$5 250
+- [Пайплайн программной генерации страниц из данных](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-tool-003/) — $1 225–$2 100
+- [Внутренний чат-ассистент по данным компании](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-tool-004/) — $1 575–$2 800
+- [Миграция данных из legacy-системы (ETL)](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-tool-005/) — $3 000–$5 000
+- [Браузерная автоматизация и заполнение форм](https://homgorn.github.io/ru/services/item/agents-automation-data-t1-brw-001/) — $160–$320
+- [Интеграция с legacy-порталом через браузерную автоматизацию](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-brw-002/) — $1 400–$2 625
+- [API-интеграция двух систем с вебхуками](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-api-001/) — $600–$1 100
+- [Middleware-шлюз между несовместимыми API](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-api-002/) — $1 575–$2 800
+- [ETL-пайплайн в хранилище данных](https://homgorn.github.io/ru/services/item/agents-automation-data-t3-api-003/) — $2 450–$4 200
+- [Ретейнер на сопровождение пайплайна данных](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-api-004/) — $160–$360
+- [Дашборд метрик для клиента](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-dat-001/) — $1 225–$2 100
+- [Отчётность по воронке и конверсии лидов](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-dat-002/) — $500–$900
+- [Автоматизированный ежедневный/еженедельный ресерч-дайджест](https://homgorn.github.io/ru/services/item/agents-automation-data-t4-rsr-001/) — $525–$1 050
+- [Пайплайн генерации контента из рыночных данных](https://homgorn.github.io/ru/services/item/agents-automation-data-t2-rsr-002/) — $1 050–$1 925
+- [Генерация коротких рекламных видео по текстовому описанию](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-video-001/) — $120–$240
+- [Товарное видео из каталожной фотографии](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-video-002/) — $40–$80
+- [AI UGC-ролики для рекламы пачками по 10–30 штук](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-003/) — $200–$400
+- [Программная генерация видео из HTML через API](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-004/) — $700–$1 575
+- [Программные видео с графиками и метриками](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-005/) — $240–$560
+- [Анимированное объясняющее видео на Manim](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-006/) — $300–$700
+- [Настройка мультидвижковой генерации видео — приватная замена Sora](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-007/) — $630–$1 400
+- [Подпись контента по стандарту C2PA (Content Credentials)](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-video-008/) — $100–$280
+- [Нарезка длинного видео в короткие форматы](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-video-009/) — $80–$180
+- [Брендовый ролик / видео для запуска продукта](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-video-010/) — $1 050–$2 450
+- [ИИ-озвучка для видеорекламы](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-voice-001/) — $20–$50
+- [ИИ-дубляж с синхронизацией губ](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-voice-002/) — $120–$320
+- [Субтитры и каптионы на нескольких языках](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-voice-003/) — $20–$60
+- [Настройка фирменного голоса и единообразие подачи](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-voice-004/) — $120–$280
+- [Замена фото товара и генерация фонов для каталога](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-image-001/) — $30–$100
+- [Генерация жизненных сцен и съёмка на модели](https://homgorn.github.io/ru/services/item/media-marketing-security-t1-image-002/) — $80–$200
+- [Пакет статичных рекламных креативов](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-image-003/) — $200–$440
+- [Пакет обложек и превью](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-image-004/) — $40–$100
+- [Визуальная система бренда и арт-дирекшн](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-image-005/) — $500–$1 200
+- [Серия генеративного арта для бренда](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-art-006/) — $240–$560
+- [Бренд-кит и дизайн-система](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-creative-007/) — $280–$640
+- [Пайплайн креатив-операций: от брифа до готовых ассетов](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-creative-008/) — $700–$1 575
+- [Ведение рекламы в Meta Ads на ежемесячной основе](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-media-001/) — $700–$1 575
+- [Аудит и исправление рекламного кабинета Meta](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-media-002/) — $50–$120
+- [Настройка пикселя и конверсий (Meta CAPI)](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-media-003/) — $120–$280
+- [Ведение рекламы в Google Ads на ежемесячной основе](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-media-004/) — $630–$1 400
+- [Программа A/B тестирования рекламных креативов (Meta)](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-media-005/) — $350–$770
+- [Запуск платного трафика Meta + Google на всех этапах воронки](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-media-006/) — $1 500–$3 250
+- [Библиотека текстов и хуков для рекламы](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-media-007/) — $120–$280
+- [Приветственная и онбординговая цепочка писем](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-auto-001/) — $160–$360
+- [Нуртинг лидов: жизненный цикл и скоринг](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-auto-002/) — $420–$980
+- [Брошенная корзина и реактивация базы](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-auto-003/) — $140–$320
+- [Спасение доставляемости писем и прогрев домена](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-auto-004/) — $160–$400
+- [Ведение маркетинговой автоматизации на ежемесячной основе](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-auto-005/) — $300–$700
+- [Поиск и outreach к инфлюенсерам и авторам](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-creator-001/) — $200–$440
+- [Управление креаторской кампанией UGC](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-creator-002/) — $240–$520
+- [Мониторинг упоминаний бренда и отзывов](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-reput-001/) — $160–$400
+- [Система ответов на отзывы и отчёт по репутации](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-reput-002/) — $160–$360
+- [Проверка контрагента и due diligence (OSINT)](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-osint-001/) — $240–$600
+- [Проверка контрагента-физлица или руководителя (деловой контекст)](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-osint-002/) — $280–$700
+- [Мониторинг конкурентов: цены, сайт, креативы](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-osint-003/) — $200–$440
+- [ИИ-ловушка для спамеров в Telegram](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-bot-001/) — $160–$400
+- [Защита сайта от ботов и массового скрапинга](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-bot-002/) — $200–$480
+- [Настройка модерации сообществ в Discord и Telegram](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-bot-003/) — $120–$320
+- [Обзор безопасности веб-приложения по OWASP Top 10](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-sec-001/) — $525–$1 225
+- [Пентест веб-приложения или API (с разрешения)](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-sec-002/) — $700–$1 750
+- [Усиление защиты VPS и сервера](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-sec-003/) — $120–$320
+- [Усиление и чистка WordPress / WooCommerce](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-sec-004/) — $100–$280
+- [Абонентское сопровождение по инцидентам безопасности](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-sec-005/) — $350–$1 400
+- [Аудит зависимостей и цепочки поставок ПО](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-sec-006/) — $60–$160
+- [Абонентская внешняя экспертиза по безопасности](https://homgorn.github.io/ru/services/item/media-marketing-security-t4-sec-007/) — $200–$800
+- [Отчётный дашборд для клиента](https://homgorn.github.io/ru/services/item/media-marketing-security-t3-data-001/) — $525–$1 225
+- [Пайплайн сбора лидов и данных о компаниях](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-data-002/) — $420–$980
+- [Аудит и оптимизация расходов на ИИ-модели](https://homgorn.github.io/ru/services/item/media-marketing-security-t2-data-003/) — $60–$160

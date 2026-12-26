@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Security &amp; WordPress Hardening</title>
-  <meta name="description" content="Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.">
+  <title>WordPress &amp; CMS Security | Leinid D</title>
+  <meta name="description" content="CMS hardening checklist covering plugin audits, 2FA, login rate limiting, wp-config.php protection, XML-RPC lockdown, and tested backups.">
   <link rel="canonical" href="https://homgorn.github.io/en/category/security.html">
   <link rel="alternate" hreflang="ru" href="https://homgorn.github.io/category/security.html">
   <link rel="alternate" hreflang="en" href="https://homgorn.github.io/en/category/security.html">
   <link rel="alternate" hreflang="x-default" href="https://homgorn.github.io/">
-  <meta property="og:title" content="Security &amp; WordPress Hardening">
-  <meta property="og:description" content="Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.">
+  <meta property="og:title" content="WordPress &amp; CMS Security | Leinid D">
+  <meta property="og:description" content="CMS hardening checklist covering plugin audits, 2FA, login rate limiting, wp-config.php protection, XML-RPC lockdown, and tested backups.">
   <meta property="og:image" content="https://homgorn.github.io/og/home.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="homgorn.github.io — Security &amp; WordPress Hardening">
+  <meta property="og:image:alt" content="homgorn.github.io — WordPress &amp; CMS Security">
   <meta property="og:url" content="https://homgorn.github.io/en/category/security.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Security &amp; WordPress Hardening">
-  <meta name="twitter:description" content="Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.">
+  <meta name="twitter:title" content="WordPress &amp; CMS Security | Leinid D">
+  <meta name="twitter:description" content="CMS hardening checklist covering plugin audits, 2FA, login rate limiting, wp-config.php protection, XML-RPC lockdown, and tested backups.">
   <meta name="twitter:image" content="https://homgorn.github.io/og/home.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -28,8 +28,8 @@
   <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt">
   <link rel="alternate" type="text/plain" title="LLMs Full Reference" href="/llms-full.txt">
   <link rel="stylesheet" href="/assets/site.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "author": {"@type": "Person", "name": "Leinid D"}, "description": "Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.", "inLanguage": "en", "name": "Security & WordPress Hardening", "url": "https://homgorn.github.io/en/category/security.html"}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://homgorn.github.io/", "name": "homgorn.github.io", "position": 1}, {"@type": "ListItem", "item": "https://homgorn.github.io/en/", "name": "EN", "position": 2}, {"@type": "ListItem", "item": "https://homgorn.github.io/en/category/security.html", "name": "Security & WordPress Hardening", "position": 3}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "author": {"@type": "Person", "name": "Leinid D"}, "description": "CMS hardening checklist covering plugin audits, 2FA, login rate limiting, wp-config.php protection, XML-RPC lockdown, and tested backups.", "inLanguage": "en", "name": "WordPress & CMS Security", "url": "https://homgorn.github.io/en/category/security.html"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://homgorn.github.io/", "name": "homgorn.github.io", "position": 1}, {"@type": "ListItem", "item": "https://homgorn.github.io/en/", "name": "EN", "position": 2}, {"@type": "ListItem", "item": "https://homgorn.github.io/en/category/security.html", "name": "WordPress & CMS Security", "position": 3}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -51,19 +51,26 @@
   </header>
   <main id="main">
     <div class="wrap">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/en/">Home</a> / <a href="/en/">Catalog</a> / <span>Security &amp; WordPress Hardening</span></nav>
-      <div class="hero"><h1>Security &amp; WordPress Hardening</h1><p class="lede">Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.</p></div>
-      <div class="answer-first"><p>Updated hub: browse the interactive catalog, Top 15 popular packages, and live budget estimator.</p><div class="btn-row"><a class="btn" href="/en/services/popular/">Top 15 Services</a><a class="btn ghost" href="/en/services/#estimator">Budget Estimator</a><a class="btn ghost" href="/en/services/catalogue/?cluster=media-marketing-security">Matching Services</a><a class="btn ghost" href="/en/projects/">172 Public Repos</a></div></div><div class="legacy-merged"><section class="card"><h2>Overview</h2><p>Security audit checklist, CSP/SSL headers, plugin hygiene, and backups.</p><p><a href="/en/services/catalogue/?cluster=media-marketing-security">Browse matching engineering services in the full catalogue →</a></p></section></div>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/en/">Home</a> / <a href="/en/">Catalog</a> / <span>WordPress &amp; CMS Security</span></nav>
+      <div class="hero"><h1>WordPress &amp; CMS Security</h1><p class="lede">CMS hardening checklist covering plugin audits, 2FA, login rate limiting, wp-config.php protection, XML-RPC lockdown, and tested backups.</p></div>
+      <div class="answer-first"><p>Updated hub: browse the interactive catalog, Top 15 popular packages, and live budget estimator.</p><div class="btn-row"><a class="btn" href="/en/services/popular/">Top 15 Services</a><a class="btn ghost" href="/en/services/#estimator">Budget Estimator</a><a class="btn ghost" href="/en/services/catalogue/?cluster=media-marketing-security">Matching Services</a><a class="btn ghost" href="/en/projects/">172 Public Repos</a></div></div><div class="legacy-merged">
+<h2>Core Focus</h2>
+<section class="grid">
+<article class="card"><h3>WordPress Admin &amp; Access Audit</h3><p>User-role cleanup, abandoned plugin removal, two-factor authentication, and login attempt throttling.</p><div class="meta"><span class="tag acc">T1 · $100–$320</span><a class="tag ok" href="/en/blog/wordpress-security-checklist.html">WordPress Checklist</a></div></article>
+<article class="card"><h3>File Lockdown &amp; Backups</h3><p>Disable <code>DISALLOW_FILE_EDIT</code>, protect <code>wp-config.php</code>, shut down unused XML-RPC, and automate off-site database/media backups.</p><div class="meta"><span class="tag">Hardening</span><a class="tag" href="/en/services/popular/">Security Package</a></div></article>
+</section>
+<section class="card"><h2>Need web-app or infrastructure hardening?</h2><p>For CSP/HSTS HTTP security headers, secret scanning, Privacy Firewall, and SPDX audits, see <a href="/en/category/security-protection.html">Web App &amp; Infrastructure Hardening</a>.</p></section>
+</div>
       <section id="contacts">
         <div class="cta-band">
           <h2>Ready to Ship Audited Open-Source Stacks?</h2>
           <p class="lede">Fixed-scope deployment, AI agents, technical SEO/AEO/GEO, and clean engineering handovers.</p>
           <div class="btn-row">
-            <a class="btn" href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20Security%20%26%20WordPress%20Hardening%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">Discuss on WhatsApp</a>
+            <a class="btn" href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20WordPress%20%26%20CMS%20Security%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">Discuss on WhatsApp</a>
             <a class="btn ghost" href="https://t.me/notview" rel="noopener">Telegram @notview</a>
             <a class="btn ghost" href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a>
           </div>
-          <p class="cta-meta">Owner: <strong>Leinid D</strong> · <a href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a> · <a href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20Security%20%26%20WordPress%20Hardening%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">+7 705 438 4888</a> · <a href="https://t.me/notview" rel="noopener">@notview</a></p>
+          <p class="cta-meta">Owner: <strong>Leinid D</strong> · <a href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a> · <a href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20WordPress%20%26%20CMS%20Security%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">+7 705 438 4888</a> · <a href="https://t.me/notview" rel="noopener">@notview</a></p>
         </div>
       </section>
     </div>
@@ -100,7 +107,7 @@
         <div class="footer-col">
           <p class="footer-title">Connect</p>
           <a href="mailto:refertur.net@gmail.com">refertur.net@gmail.com</a>
-          <a href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20Security%20%26%20WordPress%20Hardening%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">WhatsApp +7 705 438 4888</a>
+          <a href="https://wa.me/77054384888?text=Hi%20Leinid%20D%2C%20inquiring%20about%20WordPress%20%26%20CMS%20Security%20%28https%3A//homgorn.github.io/en/category/security.html%29" rel="noopener">WhatsApp +7 705 438 4888</a>
           <a href="https://t.me/notview" rel="noopener">Telegram @notview</a>
           <a href="https://github.com/homgorn" rel="noopener">GitHub</a>
           <a href="/sitemap.xml">Sitemap</a>
